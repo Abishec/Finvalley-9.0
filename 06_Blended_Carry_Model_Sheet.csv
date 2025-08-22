@@ -1,0 +1,10 @@
+Description,Excel Formula,Calculated Value,Notes
+Partial GP Carry (50%),=ResetCarry!B2 * 0.5,9226877,Partial portion crystallized upfront (assumed 50%)
+GP Rollover Capital,=Inputs!B3 * Inputs!B12 / 100,84900000,GP commits capital into continuation fund
+Continuation Fund Size,=LPDist!B3 + B2,608900000,Size of continuation fund
+Projected NAV (5 years),=B3 * (1 + Inputs!B11/100)^Inputs!B8,1224715391,Growth projection of continuation fund
+Future Excess Profit,=B4 - B3,615815391,Profit above continuation fund NAV
+GP Future Carry,=B5 * Inputs!B7 / 100,123163078,Carry on appreciation over continuation fund NAV
+LP Future Share,=B5 * (1 - Inputs!B7/100),492652313,LP share of future appreciation
+TOTAL GP PROCEEDS,=B1 + B2 + B6,217289955,Total GP proceeds (partial carry + rollover + future carry)
+TOTAL LP PROCEEDS,=LPDist!B2 + (LPDist!B3 - B2) + B7,1087752313,Total LP proceeds (exit + net rolling + future share)

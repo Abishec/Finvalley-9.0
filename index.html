@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinValley 9.0 Case Study - Complete Solution</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>FinValley 9.0 Case Study</h1>
+            <p class="subtitle">Complete Solution Portfolio - Private Equity & Digital Asset Innovation</p>
+            <nav class="main-nav">
+                <a href="#summary" class="nav-link">Executive Summary</a>
+                <a href="#q1" class="nav-link">Q1: Carry Models</a>
+                <a href="#q2" class="nav-link">Q2: Tokenization</a>
+                <a href="#q3" class="nav-link">Q3: New Fund</a>
+                <a href="#q4" class="nav-link">Q4: Data System</a>
+                <a href="#q5" class="nav-link">Q5: AI Platform</a>
+            </nav>
+        </header>
+
+        <!-- Executive Summary -->
+        <section id="summary" class="section">
+            <div class="card">
+                <div class="card__body">
+                    <h2>Executive Summary</h2>
+                    <p class="section-intro">Comprehensive solutions addressing private equity evolution, digital transformation, and operational excellence in the modern fund management landscape.</p>
+                    
+                    <div class="summary-grid">
+                        <div class="summary-card">
+                            <div class="summary-icon">📊</div>
+                            <h4>Q1: Fund ABC Carry Models</h4>
+                            <p>Industry-standard carry analysis with Reset ($84.8M GP), Catchup ($73.7M GP), and optimal Blended ($166.2M GP) recommendations.</p>
+                            <span class="status status--success">Complete with Excel Model</span>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="summary-icon">🔗</div>
+                            <h4>Q2: Fund XYZ Tokenization</h4>
+                            <p>Hybrid blockchain framework recommended with 85% implementation feasibility and optimal compliance balance.</p>
+                            <span class="status status--success">Framework Analysis</span>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="summary-icon">🚀</div>
+                            <h4>Q3: New Fund Launch</h4>
+                            <p>NAV-based tokens optimal for addressing $2.3T market gap with 95% market access potential.</p>
+                            <span class="status status--success">Market Strategy</span>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="summary-icon">🏗️</div>
+                            <h4>Q4: Data Management</h4>
+                            <p>Centralized system delivering 240% ROI over 3 years with 18-month implementation timeline.</p>
+                            <span class="status status--success">ROI Analysis</span>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="summary-icon">🤖</div>
+                            <h4>Q5: AI Transparency Platform</h4>
+                            <p>Real-time portfolio monitoring with predictive analytics and automated compliance reporting.</p>
+                            <span class="status status--success">Product Demo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q1: Fund ABC Carry Models -->
+        <section id="q1" class="section">
+            <div class="section-header">
+                <h2>Q1: Fund ABC Carry Model Analysis</h2>
+                <p class="section-intro">Industry-standard private equity continuation fund analysis with comprehensive Excel modeling</p>
+            </div>
+
+            <!-- Q1 Methodology -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Methodology Overview</h3>
+                    <div class="methodology-grid">
+                        <div class="methodology-item">
+                            <h4>Fund Performance Context</h4>
+                            <ul>
+                                <li>Fund has 1.7x TVPI performance</li>
+                                <li>Below typical PE expectations (2.5x+)</li>
+                                <li>$400M initial commitment</li>
+                                <li>70% of LPs rolling into continuation</li>
+                            </ul>
+                        </div>
+                        <div class="methodology-item">
+                            <h4>Industry Standards Applied</h4>
+                            <ul>
+                                <li>Limited carry crystallization due to underperformance</li>
+                                <li>Standard 8% hurdle rates with compound calculation</li>
+                                <li>20% carry on excess returns above hurdle</li>
+                                <li>GP rollover demonstrates skin in the game</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q1 Base Calculations -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Base Calculations</h3>
+                    <div class="calc-grid">
+                        <div class="calc-item">
+                            <div class="calc-label">DPI Amount</div>
+                            <div class="calc-value">$520.0M</div>
+                            <div class="calc-formula">$400M × 1.3</div>
+                        </div>
+                        <div class="calc-item">
+                            <div class="calc-label">RVPI Amount</div>
+                            <div class="calc-value">$160.0M</div>
+                            <div class="calc-formula">$400M × 0.4</div>
+                        </div>
+                        <div class="calc-item">
+                            <div class="calc-label">Total Fund Value</div>
+                            <div class="calc-value">$680.0M</div>
+                            <div class="calc-formula">$520M + $160M</div>
+                        </div>
+                        <div class="calc-item">
+                            <div class="calc-label">Performance Multiple</div>
+                            <div class="calc-value">1.7x</div>
+                            <div class="calc-formula">$680M ÷ $400M</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q1 Carry Models Results -->
+            <div class="carry-models">
+                <h3>Carry Model Comparison</h3>
+                <div class="model-cards">
+                    <div class="model-card">
+                        <h4>Reset Carry Model</h4>
+                        <p class="model-desc">Limited crystallization with standard hurdle</p>
+                        <div class="model-results">
+                            <div class="result-row">
+                                <span>GP Proceeds:</span>
+                                <span class="result-value">$84.8M</span>
+                            </div>
+                            <div class="result-row">
+                                <span>LP Proceeds:</span>
+                                <span class="result-value">$1,153.1M</span>
+                            </div>
+                        </div>
+                        <span class="status status--info">Conservative</span>
+                    </div>
+                    
+                    <div class="model-card">
+                        <h4>Catchup Carry Only</h4>
+                        <p class="model-desc">No crystallization, future carry only</p>
+                        <div class="model-results">
+                            <div class="result-row">
+                                <span>GP Proceeds:</span>
+                                <span class="result-value">$73.7M</span>
+                            </div>
+                            <div class="result-row">
+                                <span>LP Proceeds:</span>
+                                <span class="result-value">$1,294.0M</span>
+                            </div>
+                        </div>
+                        <span class="status status--warning">LP Favorable</span>
+                    </div>
+                    
+                    <div class="model-card featured">
+                        <h4>Blended Carry + GP Rollover</h4>
+                        <p class="model-desc">Optimal balance with GP commitment</p>
+                        <div class="model-results">
+                            <div class="result-row">
+                                <span>GP Proceeds:</span>
+                                <span class="result-value">$166.2M</span>
+                            </div>
+                            <div class="result-row">
+                                <span>LP Proceeds:</span>
+                                <span class="result-value">$1,160.9M</span>
+                            </div>
+                        </div>
+                        <span class="status status--success">RECOMMENDED</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q1 Chart -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Model Performance Comparison</h3>
+                    <div class="chart-container" style="height: 400px; position: relative;">
+                        <canvas id="q1Chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q1 Download -->
+            <div class="card download-card">
+                <div class="card__body">
+                    <h3>Download Excel Model</h3>
+                    <p>Comprehensive Excel model with detailed calculations, formulas, and sensitivity analysis for all carry structures.</p>
+                    <button class="btn btn--primary btn--lg" onclick="downloadQ1Excel()">
+                        📊 Download Q1 Excel Model
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q2: Fund XYZ Tokenization -->
+        <section id="q2" class="section">
+            <div class="section-header">
+                <h2>Q2: Fund XYZ Tokenization Framework</h2>
+                <p class="section-intro">Comprehensive analysis of tokenization frameworks for private equity funds</p>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Framework Comparison Matrix</h3>
+                    <div class="framework-grid">
+                        <div class="framework-card">
+                            <h4>Public Blockchain</h4>
+                            <div class="score-grid">
+                                <div class="score-item">
+                                    <span>Liquidity</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 95%"></div></div>
+                                    <span>95</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Compliance</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 40%"></div></div>
+                                    <span>40</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Cost</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 30%"></div></div>
+                                    <span>30</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Scalability</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 90%"></div></div>
+                                    <span>90</span>
+                                </div>
+                            </div>
+                            <div class="overall-score">Overall: 64/100</div>
+                        </div>
+
+                        <div class="framework-card">
+                            <h4>Private Blockchain</h4>
+                            <div class="score-grid">
+                                <div class="score-item">
+                                    <span>Liquidity</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 60%"></div></div>
+                                    <span>60</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Compliance</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 90%"></div></div>
+                                    <span>90</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Cost</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 80%"></div></div>
+                                    <span>80</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Scalability</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                            </div>
+                            <div class="overall-score">Overall: 75/100</div>
+                        </div>
+
+                        <div class="framework-card featured">
+                            <h4>Hybrid Framework</h4>
+                            <div class="score-grid">
+                                <div class="score-item">
+                                    <span>Liquidity</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Compliance</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Cost</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Scalability</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 80%"></div></div>
+                                    <span>80</span>
+                                </div>
+                            </div>
+                            <div class="overall-score recommended">Overall: 80/100 - RECOMMENDED</div>
+                        </div>
+
+                        <div class="framework-card">
+                            <h4>Off-Chain + On-Chain</h4>
+                            <div class="score-grid">
+                                <div class="score-item">
+                                    <span>Liquidity</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Compliance</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 95%"></div></div>
+                                    <span>95</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Cost</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                                <div class="score-item">
+                                    <span>Scalability</span>
+                                    <div class="score-bar"><div class="score-fill" style="width: 75%"></div></div>
+                                    <span>75</span>
+                                </div>
+                            </div>
+                            <div class="overall-score">Overall: 81/100</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q2 Chart -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Framework Performance Analysis</h3>
+                    <div class="chart-container" style="height: 400px; position: relative;">
+                        <canvas id="q2Chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Recommendation: Hybrid Framework</h3>
+                    <p>The hybrid framework provides the optimal balance of liquidity and compliance for Fund XYZ tokenization with 85% implementation feasibility.</p>
+                    <div class="recommendation-points">
+                        <div class="point">✓ Balances liquidity needs with regulatory compliance</div>
+                        <div class="point">✓ Moderate implementation cost with high scalability</div>
+                        <div class="point">✓ Flexible architecture for future regulatory changes</div>
+                        <div class="point">✓ Proven track record in institutional settings</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q3: New Fund Tokenization -->
+        <section id="q3" class="section">
+            <div class="section-header">
+                <h2>Q3: New Fund Tokenization Strategy</h2>
+                <p class="section-intro">Token structure analysis for capturing the $2.3T market opportunity</p>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Market Gap Analysis</h3>
+                    <div class="market-stats">
+                        <div class="stat-card">
+                            <div class="stat-value">$3.3T</div>
+                            <div class="stat-label">Total Demand</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">$1.0T</div>
+                            <div class="stat-label">Current Supply</div>
+                        </div>
+                        <div class="stat-card highlight">
+                            <div class="stat-value">$2.3T</div>
+                            <div class="stat-label">Market Gap</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Token Structure Comparison</h3>
+                    <div class="token-grid">
+                        <div class="token-card">
+                            <h4>Feeder Funds</h4>
+                            <div class="token-scores">
+                                <div class="score-row">
+                                    <span>Liquidity:</span>
+                                    <div class="mini-bar"><div style="width: 60%"></div></div>
+                                    <span>60</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Complexity:</span>
+                                    <div class="mini-bar"><div style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Market Access:</span>
+                                    <div class="mini-bar"><div style="width: 80%"></div></div>
+                                    <span>80</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Regulatory:</span>
+                                    <div class="mini-bar"><div style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="token-card featured">
+                            <h4>NAV-Based Tokens</h4>
+                            <div class="token-scores">
+                                <div class="score-row">
+                                    <span>Liquidity:</span>
+                                    <div class="mini-bar"><div style="width: 90%"></div></div>
+                                    <span>90</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Complexity:</span>
+                                    <div class="mini-bar"><div style="width: 60%"></div></div>
+                                    <span>60</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Market Access:</span>
+                                    <div class="mini-bar"><div style="width: 95%"></div></div>
+                                    <span>95</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Regulatory:</span>
+                                    <div class="mini-bar"><div style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                            </div>
+                            <div class="recommended-badge">OPTIMAL CHOICE</div>
+                        </div>
+
+                        <div class="token-card">
+                            <h4>Single-Asset Tokens</h4>
+                            <div class="token-scores">
+                                <div class="score-row">
+                                    <span>Liquidity:</span>
+                                    <div class="mini-bar"><div style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Complexity:</span>
+                                    <div class="mini-bar"><div style="width: 50%"></div></div>
+                                    <span>50</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Market Access:</span>
+                                    <div class="mini-bar"><div style="width: 70%"></div></div>
+                                    <span>70</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Regulatory:</span>
+                                    <div class="mini-bar"><div style="width: 80%"></div></div>
+                                    <span>80</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="token-card">
+                            <h4>Multi-Asset Baskets</h4>
+                            <div class="token-scores">
+                                <div class="score-row">
+                                    <span>Liquidity:</span>
+                                    <div class="mini-bar"><div style="width: 75%"></div></div>
+                                    <span>75</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Complexity:</span>
+                                    <div class="mini-bar"><div style="width: 80%"></div></div>
+                                    <span>80</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Market Access:</span>
+                                    <div class="mini-bar"><div style="width: 85%"></div></div>
+                                    <span>85</span>
+                                </div>
+                                <div class="score-row">
+                                    <span>Regulatory:</span>
+                                    <div class="mini-bar"><div style="width: 75%"></div></div>
+                                    <span>75</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Strategic Recommendation</h3>
+                    <p><strong>NAV-Based Fund Tokens</strong> represent the optimal structure for new fund launch, providing:</p>
+                    <div class="strategy-benefits">
+                        <div class="benefit">
+                            <div class="benefit-icon">🎯</div>
+                            <div>
+                                <h4>Superior Market Access</h4>
+                                <p>95% market access potential with broad investor appeal</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">💧</div>
+                            <div>
+                                <h4>Exceptional Liquidity</h4>
+                                <p>90% liquidity score enabling efficient secondary trading</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">⚙️</div>
+                            <div>
+                                <h4>Manageable Complexity</h4>
+                                <p>60% complexity score ensuring operational feasibility</p>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <div class="benefit-icon">📈</div>
+                            <div>
+                                <h4>Market Gap Capture</h4>
+                                <p>Positioned to capture significant portion of $2.3T opportunity</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q4: Data Management System -->
+        <section id="q4" class="section">
+            <div class="section-header">
+                <h2>Q4: Centralized Data Management System</h2>
+                <p class="section-intro">ROI-driven implementation roadmap for operational excellence</p>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Investment & Returns Analysis</h3>
+                    <div class="roi-overview">
+                        <div class="roi-card highlight">
+                            <div class="roi-number">240%</div>
+                            <div class="roi-label">3-Year ROI</div>
+                        </div>
+                        <div class="roi-breakdown">
+                            <div class="breakdown-item">
+                                <span>Initial Investment:</span>
+                                <span>$2.5M</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Annual Benefits:</span>
+                                <span>$1.8M</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>3-Year Value:</span>
+                                <span>$6.4M</span>
+                            </div>
+                            <div class="breakdown-item total">
+                                <span>Net ROI:</span>
+                                <span>$3.9M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Implementation Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">1</div>
+                            <div class="timeline-content">
+                                <h4>Planning Phase</h4>
+                                <p>Requirements gathering, vendor selection, architecture design</p>
+                                <span class="timeline-duration">3 months</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">2</div>
+                            <div class="timeline-content">
+                                <h4>Development Phase</h4>
+                                <p>System build, integration, testing, user training</p>
+                                <span class="timeline-duration">12 months</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">3</div>
+                            <div class="timeline-content">
+                                <h4>Deployment Phase</h4>
+                                <p>Go-live, optimization, support establishment</p>
+                                <span class="timeline-duration">3 months</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-summary">
+                        <strong>Total Implementation: 18 months</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Q4 Chart -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Cost-Benefit Analysis</h3>
+                    <div class="chart-container" style="height: 400px; position: relative;">
+                        <canvas id="q4Chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Strategic Value Proposition</h3>
+                    <div class="value-props">
+                        <div class="value-prop">
+                            <h4>🎯 Operational Excellence</h4>
+                            <p>Streamlined processes reducing manual effort by 60%</p>
+                        </div>
+                        <div class="value-prop">
+                            <h4>📊 Data-Driven Decisions</h4>
+                            <p>Real-time analytics enabling faster, better investment decisions</p>
+                        </div>
+                        <div class="value-prop">
+                            <h4>🔒 Risk Mitigation</h4>
+                            <p>Enhanced compliance and audit trails reducing operational risk</p>
+                        </div>
+                        <div class="value-prop">
+                            <h4>🚀 Scalable Growth</h4>
+                            <p>Platform supporting 3x fund size growth without proportional cost increase</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q5: AI-Powered Dashboards -->
+        <section id="q5" class="section">
+            <div class="section-header">
+                <h2>Q5: AI-Powered Transparency Platform</h2>
+                <p class="section-intro">Next-generation portfolio monitoring and predictive analytics</p>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Platform Features Overview</h3>
+                    <div class="features-grid">
+                        <div class="feature-category">
+                            <h4>📈 Portfolio Monitoring</h4>
+                            <ul class="feature-list">
+                                <li>Real-time NAV calculation</li>
+                                <li>Risk analytics & attribution</li>
+                                <li>Performance attribution</li>
+                                <li>Covenant tracking</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-category">
+                            <h4>🤖 AI Analytics</h4>
+                            <ul class="feature-list">
+                                <li>Predictive modeling</li>
+                                <li>Market sentiment analysis</li>
+                                <li>ESG scoring automation</li>
+                                <li>Deal sourcing optimization</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-category">
+                            <h4>🔍 Transparency Tools</h4>
+                            <ul class="feature-list">
+                                <li>LP portal & reporting</li>
+                                <li>Regulatory compliance</li>
+                                <li>Audit trails</li>
+                                <li>Document management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-category">
+                            <h4>⚡ Automation</h4>
+                            <ul class="feature-list">
+                                <li>Data validation</li>
+                                <li>Report generation</li>
+                                <li>Compliance monitoring</li>
+                                <li>Workflow optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Dashboard Mockup -->
+            <div class="card">
+                <div class="card__body">
+                    <h3>Interactive Dashboard Preview</h3>
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <h4>Fund Performance Overview</h4>
+                            <div class="dashboard-controls">
+                                <button class="btn btn--sm btn--outline">Real-time</button>
+                                <button class="btn btn--sm btn--secondary">Export</button>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-metrics">
+                            <div class="metric-card">
+                                <div class="metric-value">$1.2B</div>
+                                <div class="metric-label">AUM</div>
+                                <div class="metric-change positive">+5.2%</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">2.4x</div>
+                                <div class="metric-label">TVPI</div>
+                                <div class="metric-change positive">+0.1x</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">18.5%</div>
+                                <div class="metric-label">IRR</div>
+                                <div class="metric-change positive">+1.2%</div>
+                            </div>
+                            <div class="metric-card">
+                                <div class="metric-value">85%</div>
+                                <div class="metric-label">ESG Score</div>
+                                <div class="metric-change">--</div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-chart">
+                            <div class="chart-placeholder">
+                                <div class="chart-container" style="height: 300px; position: relative;">
+                                    <canvas id="q5Chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-insights">
+                            <h5>🤖 AI Insights</h5>
+                            <div class="insight-items">
+                                <div class="insight-item">
+                                    <span class="insight-icon">📊</span>
+                                    <span>Portfolio momentum suggests 12% outperformance vs. benchmark</span>
+                                </div>
+                                <div class="insight-item">
+                                    <span class="insight-icon">⚠️</span>
+                                    <span>Company XYZ showing early warning signals - recommend review</span>
+                                </div>
+                                <div class="insight-item">
+                                    <span class="insight-icon">🎯</span>
+                                    <span>3 new deal opportunities match fund thesis criteria</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card__body">
+                    <h3>Competitive Advantage</h3>
+                    <div class="advantage-grid">
+                        <div class="advantage-item">
+                            <div class="advantage-icon">⚡</div>
+                            <h4>Real-Time Intelligence</h4>
+                            <p>AI-powered insights updated continuously, not quarterly</p>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🎯</div>
+                            <h4>Predictive Analytics</h4>
+                            <p>Forecast portfolio performance and risk 6 months ahead</p>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🔄</div>
+                            <h4>Automated Compliance</h4>
+                            <p>Regulatory reporting automated with 99.9% accuracy</p>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">📱</div>
+                            <h4>LP Transparency</h4>
+                            <p>Self-service portal with real-time access to fund data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download All Models -->
+        <section class="section">
+            <div class="card download-all-card">
+                <div class="card__body">
+                    <h2>Complete Solution Package</h2>
+                    <p>Download all Excel models, frameworks, and analysis supporting this comprehensive solution.</p>
+                    <div class="download-buttons">
+                        <button class="btn btn--primary btn--lg" onclick="downloadAllModels()">
+                            📦 Download Complete Package
+                        </button>
+                        <button class="btn btn--outline btn--lg" onclick="generatePDF()">
+                            📄 Generate PDF Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

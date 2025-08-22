@@ -1,0 +1,11 @@
+Parameter,Value,Excel Formula,Notes
+Initial Fund Size ($M),400.0,=400,Total fund capital at inception
+DPI Multiple,1.3,=1.3,Distributed to Paid-In capital ratio
+RVPI Multiple,0.4,=0.4,Residual Value to Paid-In capital ratio
+Hurdle Rate (%),8.0,=8,Annual preferred return threshold
+Carry Rate (%),20.0,=20,GP carried interest percentage
+Projection Period (Years),5.0,=5,Years for future projections beyond T+5
+LP Rolling Forward (%),70.0,=70,Percent LP capital rolling into continuation fund
+LP Exiting (%),30.0,=30,Percent LP capital exiting at T+5
+Annual Growth Rate (%),15.0,=15,Assumed annual appreciation beyond T+5
+GP Rollover (%),15.0,=15,GP capital reinvested in continuation fund (Blended carry)

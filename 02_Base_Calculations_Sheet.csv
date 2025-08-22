@@ -1,0 +1,7 @@
+Description,Excel Formula,Calculated Value,Notes
+Initial Commitment,=Inputs!B2,400000000,Base capital
+DPI Amount,=Inputs!B2 * Inputs!B4,520000000,Capital distributed
+RVPI Amount,=Inputs!B2 * Inputs!B5,160000000,Remaining unrealized value
+Total Fund Value (NAV) at T+5,=B3 + B4,680000000,Fund valuation at decision point
+Preferred Return Amount,=Inputs!B2 * ((1 + Inputs!B6/100)^Inputs!B8 - 1),187731231,Hurdle compounding over years
+Excess Profit,=B5 - B2 - B6,92268769,Profit above hurdle

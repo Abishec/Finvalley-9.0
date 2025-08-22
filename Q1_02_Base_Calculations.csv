@@ -1,0 +1,8 @@
+Description,Excel Formula,Calculated Value,Notes
+Initial Fund Size,=B2*1000000,400000000.0,Base capital in dollars
+DPI Amount,=B2*B3*1000000,520000000.0,$400M × 1.3 = $520M distributed
+RVPI Amount,=B2*B4*1000000,160000000.0,$400M × 0.4 = $160M remaining
+Total Fund Value at T+5,=C3+C4,680000000.0,$520M + $160M = $680M total value
+Performance Multiple,=C5/C2,1.7,$680M ÷ $400M = 1.7x multiple
+LP Exiting Capital (30%),=C3*B9/100,156000000.0,$520M × 30% = $156M to exiting LPs
+LP Rolling Capital (70%),=C5-C6,524000000.0,$680M - $156M = $524M rolling forward

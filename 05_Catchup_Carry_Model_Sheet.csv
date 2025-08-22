@@ -1,0 +1,9 @@
+Description,Excel Formula,Calculated Value,Notes
+GP Immediate Carry,=0,0,No carry crystallized upfront
+Base NAV for Growth,=BaseCalc!B5,680000000,Original total fund value at T+5
+Projected NAV (5 years),=B2 * (1 + Inputs!B11/100)^Inputs!B8,1367722887,Growth from original NAV
+Future Excess Profit,=B3 - B2,687722887,Profit above original NAV
+GP Future Carry,=B4 * Inputs!B7 / 100,137544577,Carry accrues on growth above T+5 NAV
+LP Future Share,=B4 * (1 - Inputs!B7/100),550178310,LP share of future appreciation
+TOTAL GP PROCEEDS,=B1 + B5,137544577,Total GP proceeds (future carry only)
+TOTAL LP PROCEEDS,=LPDist!B2 + LPDist!B3 + B6,1230178310,Total LP proceeds (exit + roll + future share)

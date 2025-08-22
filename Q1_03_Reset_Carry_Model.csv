@@ -1,0 +1,12 @@
+Description,Excel Formula,Calculated Value,Notes
+Historic Performance Assessment,"=""Moderate - "" & TEXT(BaseCalc!C6,""0.0"") & ""x TVPI""",Moderate - 1.7x TVPI,Fund performance assessment vs targets
+Carry Crystallized (Limited),=(BaseCalc!C5-BaseCalc!C2)*0.2*0.35,28000000,Limited due to underperformance vs 12%+ target
+Continuation Fund Base,=BaseCalc!C7,524000000,LP capital rolling into continuation fund
+Projected NAV (5yr @ 15%),=C3*(1+B11/100)^B6,1053951166,"$524M × (1.15)^5 = $1,054M projected"
+Future Appreciation,=C4-C3,529951166,"$1,054M - $524M = $530M appreciation"
+Future Hurdle (8% compound),=C3*((1+B5/100)^B6-1),245927912,$524M × ((1.08)^5 - 1) = $246M hurdle
+Net Future Excess Profit,"=MAX(0,C5-C6)",284023254,$530M - $246M = $284M net excess
+GP Future Carry (20%),=C7*B7/100,56804651,$284M × 20% = $57M GP future carry
+LP Future Share (80%),=C5-C8,473146515,$530M - $57M = $473M LP future share
+TOTAL GP PROCEEDS,=C2+C8,84804651,$28M crystallized + $57M future = $85M total GP
+TOTAL LP PROCEEDS,=BaseCalc!C6+BaseCalc!C7+C9,1153146515,"$156M exit + $524M roll + $473M future = $1,153M total LP"

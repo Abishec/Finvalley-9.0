@@ -1,0 +1,12 @@
+Parameter,Value,Cell Reference,Formula for Excel,Description
+Initial Commitment,400000000.0,B2,400000000,Total fund capital committed
+NAV at T+5,566000000.0,B3,566000000,Fund NAV at decision point T+5
+DPI at T+5,1.3,B4,1.3,Distributed Paid In multiple at T+5
+RVPI at T+5,0.4,B5,0.4,Residual Paid In multiple at T+5
+Hurdle Rate (%),8.0,B6,8,Annual preferred return
+Carry Rate (%),20.0,B7,20,GP carried interest rate
+Projection Years,5.0,B8,5,Years modeled beyond T+5 for growth
+LP Rolling Forward (%),70.0,B9,70,Percent LP capital rolling into continuation fund
+LP Exiting (%),30.0,B10,30,Percent LP capital exiting
+Annual Growth Rate (%),15.0,B11,15,Assumed annual appreciation beyond T+5
+GP Rollover (%),15.0,B12,15,GP capital reinvested in continuation fund (Blended carry)

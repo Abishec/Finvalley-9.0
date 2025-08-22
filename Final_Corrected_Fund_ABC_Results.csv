@@ -1,0 +1,4 @@
+Model,GP_Proceeds_M,LP_Proceeds_M,Key_Features
+Reset Carry,$84.8M,$1153.1M,Limited crystallization + future carry with standard hurdle
+Catchup Carry Only,$73.7M,$1294.0M,No crystallization + future carry with standard hurdle
+Blended Carry + GP Rollover,$166.2M,$1160.9M,Minimal crystallization + GP rollover + enhanced hurdle

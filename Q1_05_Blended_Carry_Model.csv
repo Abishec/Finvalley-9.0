@@ -1,0 +1,13 @@
+Description,Excel Formula,Calculated Value,Notes
+Partial GP Carry (50% of limited),=ResetCarry!C2*0.5,14000000,50% of Reset Carry crystallization = $14M
+GP Rollover Capital (15% of fund),=BaseCalc!C5*B12/100,102000000,$680M × 15% = $102M GP rollover
+Adjusted LP Rolling Capital,=BaseCalc!C7-C2,422000000,$524M - $102M = $422M adjusted LP rolling
+Continuation Fund Size,=C3+C2,626000000,$422M + $102M = $626M continuation fund
+Projected NAV (5yr @ 15%),=C4*(1+B11/100)^B6,1259109599,"$626M × (1.15)^5 = $1,259M projected"
+Total Future Appreciation,=C5-C4,633109599,"$1,259M - $626M = $633M appreciation"
+Enhanced Future Hurdle (10%),=C4*((1+10/100)^B6-1),382179260,$626M × ((1.10)^5 - 1) = $382M enhanced hurdle
+Net Future Excess Profit,"=MAX(0,C6-C7)",250930339,$633M - $382M = $251M net excess
+GP Future Carry (20%),=C8*B7/100,50186068,$251M × 20% = $50M GP future carry
+LP Future Share (80%),=C6-C9,582923531,$633M - $50M = $583M LP future share
+TOTAL GP PROCEEDS,=C1+C2+C9,166186068,$14M partial + $102M rollover + $50M future = $166M total GP
+TOTAL LP PROCEEDS,=BaseCalc!C6+C3+C10,1160923531,"$156M exit + $422M roll + $583M future = $1,161M total LP"

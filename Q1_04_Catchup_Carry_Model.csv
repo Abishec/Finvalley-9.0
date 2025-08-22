@@ -1,0 +1,11 @@
+Description,Excel Formula,Calculated Value,Notes
+GP Immediate Carry,=0,0,No carry crystallized at T+5
+Base NAV for Growth,=BaseCalc!C5,680000000,Current total fund value as growth base
+Projected NAV (5yr @ 15%),=C2*(1+B11/100)^B6,1367722887,"$680M × (1.15)^5 = $1,368M projected"
+Total Future Appreciation,=C3-C2,687722887,"$1,368M - $680M = $688M total appreciation"
+Future Hurdle (8% compound),=C2*((1+B5/100)^B6-1),319143092,$680M × ((1.08)^5 - 1) = $319M hurdle
+Net Future Excess Profit,"=MAX(0,C4-C5)",368579795,$688M - $319M = $369M net excess
+GP Future Carry (20%),=C6*B7/100,73715959,$369M × 20% = $74M GP future carry
+LP Future Share (80%),=C4-C7,614006928,$688M - $74M = $614M LP future share
+TOTAL GP PROCEEDS,=C1+C7,73715959,$0 immediate + $74M future = $74M total GP
+TOTAL LP PROCEEDS,=BaseCalc!C6+BaseCalc!C7+C8,1294006928,"$156M exit + $524M roll + $614M future = $1,294M total LP"

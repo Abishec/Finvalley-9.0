@@ -1,0 +1,12 @@
+Description,Excel Formula,Calculated Value,Notes
+GP Rollover Capital,=0,0,$0 (assuming no GP capital roll here)
+GP Carry Crystallized,=BaseCalc!B6 * Inputs!B7 / 100,18453754,Carry applied on all profits now
+LP Proceeds Exiting,=LPDist!B2,156000000,Exit LPs cash out
+LP Proceeds Rolling,=LPDist!B3,524000000,LP share in continuation fund
+Total Continuation Fund Size,=B4 + B1,524000000,New fund size with GP reinvestment
+Projected NAV (5 years),=B5 * (1 + Inputs!B11/100)^Inputs!B8,1053951166,Growth projection beyond T+5
+Future Excess Profit,=B6 - B5,529951166,Profit subject to carry
+GP Future Carry,=B7 * Inputs!B7 / 100,105990233,GP's share of profit after hurdle
+LP Future Share,=B7 * (1 - Inputs!B7/100),423960933,LP's share of future profit
+TOTAL GP PROCEEDS,=B2 + B8,124443987,Total GP proceeds (immediate + future)
+TOTAL LP PROCEEDS,=B3 + B4 + B9,1103960933,Total LP proceeds (all components)
